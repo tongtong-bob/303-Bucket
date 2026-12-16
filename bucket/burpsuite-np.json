@@ -2,12 +2,12 @@
     "description": "The leading toolkit for web security testing.(Scoop bucket by arch3rpro)",
     "homepage": "https://portswigger.net/",
     "license": "Proprietary",
-    "version": "2026.12.2",
+    "version": "2026.12.3",
     "notes": "需要自行注册",
     "architecture": {
         "64bit": {
-            "url": "https://portswigger-cdn.net/burp/releases/download?product=pro&version=2026.12.2&type=WindowsX64",
-            "hash": "25350ddc4ecaaffcbd0e19e0f65ea4d288994df22553eb018acd1bdf8057dfbd"
+            "url": "https://portswigger-cdn.net/burp/releases/download?product=pro&version=2026.12.3&type=WindowsX64",
+            "hash": "822761ad28291ff236a5efe9ccdc5808582dbea220299d1865850dd134fd836d"
         }
     },
     "installer": {
